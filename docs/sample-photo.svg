@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="800" viewBox="0 0 360 400" role="img" aria-label="FileKit illustrated test portrait">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#94ccf1"/><stop offset="1" stop-color="#b6e4fa"/></linearGradient>
+    <linearGradient id="hair" x2="0.9" y2="1"><stop stop-color="#303952"/><stop offset="1" stop-color="#171f35"/></linearGradient>
+    <linearGradient id="skin" x2="0.3" y2="1"><stop stop-color="#f4b392"/><stop offset=".48" stop-color="#ffd2ae"/><stop offset="1" stop-color="#f4b695"/></linearGradient>
+    <linearGradient id="suit" x2=".3" y2="1"><stop stop-color="#364b73"/><stop offset="1" stop-color="#182d51"/></linearGradient>
+    <path id="eye" d="M125 168q14-12 33 0-16 10-33 0" fill="#fcf8f2"/>
+    <g id="features">
+      <path d="M119 150q13-14 38-5l3 5q-20-4-41 0" fill="#49323a"/>
+      <use href="#eye"/>
+      <circle cx="142" cy="167" r="6.2" fill="#393345"/>
+      <circle cx="143" cy="166" r="3.4" fill="#18192a"/>
+      <circle cx="144" cy="164" r="1.9" fill="white"/>
+      <path d="M122 165q17-10 36 2" fill="none" stroke="#352c37" stroke-width="2.2" stroke-linecap="round"/>
+      <ellipse cx="132" cy="195" rx="17" ry="6" fill="#ee907e" opacity=".32"/>
+    </g>
+  </defs>
+  <rect width="360" height="400" fill="url(#bg)"/>
+  <path fill="url(#hair)" d="M90 278c19-62-14-112 6-179 9-33 32-55 78-55 52-8 83 22 92 64 12 52-11 95 8 165-34 26-66 34-94 36-36-1-67-14-90-31"/>
+  <path fill="#f0ab86" d="M147 217h66v54l31 18-64 77-64-77 31-18z"/>
+  <path fill="#d5816c" opacity=".55" d="M147 225h66v33l-26 24q-24-5-40-17z"/>
+  <g fill="#f1a586">
+    <ellipse cx="108" cy="177" rx="13" ry="21" transform="rotate(-19 108 177)"/>
+    <ellipse cx="252" cy="177" rx="13" ry="21" transform="rotate(19 252 177)"/>
+  </g>
+  <path fill="url(#skin)" d="M106 141q0-71 74-71 75 0 74 71l-5 45q-4 31-26 52-26 24-43 24-17 0-43-24-22-21-26-52z"/>
+  <path fill="url(#hair)" d="M106 177q0-53 33-75 21-15 26-27 17 33 60 46 23 7 28 50 24-78-35-107-49-27-93 5-38 26-19 108"/>
+  <path d="M109 120q14-49 51-55m13-2q18 35 57 46" fill="none" stroke="#45516a" stroke-width="4" opacity=".45" stroke-linecap="round"/>
+  <use href="#features"/><use href="#features" transform="translate(360) scale(-1 1)"/>
+  <path d="M180 169l-6 27q3 4 11 2" fill="none" stroke="#dd8d73" stroke-linecap="round" stroke-width="2.5"/>
+  <path d="M157 216q12-4 23-2 11-2 23 2-22 21-46 0" fill="#c45f5c"/>
+  <path d="M158 216q22 6 44 0" stroke="#a0464d" fill="none" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M59 400l30-85 48-45 43 40 43-40 48 45 30 85z" fill="#f4fbff"/>
+  <path d="M180 310l-43-40-10 26 28 34zM180 310l43-40 10 26-28 34z" fill="#dae4ed"/>
+  <path d="M15 400l10-53q5-29 42-41l59-24 42 118zM345 400l-10-53q-5-29-42-41l-59-24-42 118z" fill="url(#suit)"/>
+  <path d="M139 265L95 301l14 15-19 12 62 72h21zM221 265l44 36-14 15 19 12-62 72h-21z" fill="#3a527b"/>
+  <path d="M139 265l-7 19 21 42 27-16zM221 265l7 19-21 42-27-16z" fill="#fff"/>
+  <path d="M180 313v87" stroke="#d6e6ee" stroke-width="2"/><circle cx="186" cy="345" r="3" fill="#d6e6ee"/>
+</svg>

@@ -1,0 +1,186 @@
+{
+  "pages": [
+    {
+      "index": 1,
+      "kind": "clean",
+      "reference": "申请材料审核\n请在下午三点提交会议记录。\n文件上传前需要核对姓名与编号。"
+    },
+    {
+      "index": 2,
+      "kind": "clean",
+      "reference": "会议安排通知\n会议地点调整到三楼第二会议室。\n请参会人员做好准备，准时到场。"
+    },
+    {
+      "index": 3,
+      "kind": "clean",
+      "reference": "图书借阅指南\n请将归还的图书放在指定位置。\n借阅记录可以在服务窗口查询。"
+    },
+    {
+      "index": 4,
+      "kind": "clean",
+      "reference": "本月工作计划\n请在周五上午完成资料整理。\n各组负责人请认真核对表格。"
+    },
+    {
+      "index": 5,
+      "kind": "clean",
+      "reference": "项目进度说明\n所有文件均按规定顺序归档。\n修改内容请标注日期和负责人。"
+    },
+    {
+      "index": 6,
+      "kind": "clean",
+      "reference": "校园开放活动\n参观人员请从东门进入校园。\n本次活动不需要提前预约。"
+    },
+    {
+      "index": 7,
+      "kind": "clean",
+      "reference": "订单确认记录\n收货后请核实商品的数量和规格。\n如需更改地址，请尽快联系我们。"
+    },
+    {
+      "index": 8,
+      "kind": "clean",
+      "reference": "资料移交清单\n请将纸质文件装入蓝色文件夹。\n电子文档可以保存在本地电脑。"
+    },
+    {
+      "index": 9,
+      "kind": "clean",
+      "reference": "课程报名说明\n每位同学需要填写完整的报名表。\n请检查个人信息是否准确。"
+    },
+    {
+      "index": 10,
+      "kind": "clean",
+      "reference": "设备使用说明\n操作完成后请关闭电源开关。\n定期维护可以延长设备使用寿命。"
+    },
+    {
+      "index": 11,
+      "kind": "clean",
+      "reference": "费用报销流程\n请将原始凭证和发票分别整理。\n审批通过后可以查询付款记录。"
+    },
+    {
+      "index": 12,
+      "kind": "clean",
+      "reference": "扫描文件测试\n清晰的印刷文字便于阅读。\n识别完成后请再次核对原件。"
+    },
+    {
+      "index": 13,
+      "kind": "clean",
+      "reference": "Meeting minutes\nPlease review the notes by Friday.\nSave your changes before closing the file."
+    },
+    {
+      "index": 14,
+      "kind": "clean",
+      "reference": "Local processing\nChoose a recording from your computer.\nCheck the transcript before sharing it."
+    },
+    {
+      "index": 15,
+      "kind": "clean",
+      "reference": "Reservation summary\nThe new room is available on Monday.\nPlease arrive ten minutes early."
+    },
+    {
+      "index": 16,
+      "kind": "clean",
+      "reference": "Office supplies\nCheck the quantity on the packing slip.\nReport any errors to the office manager."
+    },
+    {
+      "index": 17,
+      "kind": "clean",
+      "reference": "Reading schedule\nThe library opens at nine in the morning.\nBooks are due at the end of the month."
+    },
+    {
+      "index": 18,
+      "kind": "clean",
+      "reference": "Project update\nThe first draft is ready for review.\nSelect a date for the next meeting."
+    },
+    {
+      "index": 19,
+      "kind": "clean",
+      "reference": "Event information\nThe entrance is next to the main building.\nPlease present your ticket at the door."
+    },
+    {
+      "index": 20,
+      "kind": "clean",
+      "reference": "Application form\nComplete the fields on the first page.\nPrint your full name at the bottom."
+    },
+    {
+      "index": 21,
+      "kind": "clean",
+      "reference": "申请编号 FK-1307\n请检查金额 1,280.50 元。\nDocument processing test"
+    },
+    {
+      "index": 22,
+      "kind": "clean",
+      "reference": "FileKit 2026\n本地计算，保护隐私。\nSave a copy of the original PDF."
+    },
+    {
+      "index": 23,
+      "kind": "clean",
+      "reference": "Receipt 0456\n发票金额 156.80 元。\n请核对日期和编号。"
+    },
+    {
+      "index": 24,
+      "kind": "clean",
+      "reference": "Review report\n会议日期 2026 年 12 月 29 日\n文件编号 FK-2805"
+    },
+    {
+      "index": 25,
+      "kind": "tilted",
+      "reference": "会议安排通知\n会议地点调整到三楼第二会议室。\n请参会人员做好准备，准时到场。"
+    },
+    {
+      "index": 26,
+      "kind": "tilted",
+      "reference": "Reading schedule\nThe library opens at nine in the morning.\nBooks are due at the end of the month."
+    },
+    {
+      "index": 27,
+      "kind": "small",
+      "reference": "订单确认记录\n收货后请核实商品的数量和规格。\n如需更改地址，请尽快联系我们。"
+    },
+    {
+      "index": 28,
+      "kind": "small",
+      "reference": "Event information\nThe entrance is next to the main building.\nPlease present your ticket at the door."
+    },
+    {
+      "index": 29,
+      "kind": "columns",
+      "reference": "姓名        编号        金额\n张宁        0012        150.00\n王林        0013        200.00"
+    },
+    {
+      "index": 30,
+      "kind": "columns",
+      "reference": "Item          Units          Total\nBook          12          120.00\nPen          20          50.00"
+    }
+  ],
+  "phrases": [
+    "请核对申请编号 0012。",
+    "金额为 1,280.50 元。",
+    "会议改在下午三点。",
+    "欢迎使用本地工具箱。",
+    "2026 年 12 月 29 日。",
+    "请把录音转成文字。",
+    "把扫描资料保存为文档。",
+    "你可以直接校对数字。",
+    "明天的天气怎么样？",
+    "单击按钮即可保存文件。",
+    "附近的银行今天营业。",
+    "重新打开这份材料。",
+    "北京到上海有多远？",
+    "请检查第 25 页。",
+    "进度已完成 97%。",
+    "感谢你的参与！",
+    "我们会按照约定的时间出发。",
+    "导出 MP3 后请记得试听。",
+    "上午有一节英语课。",
+    "请送到第二会议室。",
+    "FileKit is ready to use.",
+    "Welcome back!",
+    "Please check your documents.",
+    "The weather is warm today.",
+    "We will meet at three o’clock.",
+    "Choose an audio track.",
+    "The next page is blank.",
+    "Save a copy on your computer.",
+    "Good morning, everyone!",
+    "感谢使用 FileKit。"
+  ]
+}

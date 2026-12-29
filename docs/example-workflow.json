@@ -1,0 +1,38 @@
+{
+  "name": "报名材料 413x579",
+  "steps": [
+    {
+      "kind": "photo",
+      "value": {
+        "width": 413,
+        "height": 579,
+        "kb": 200,
+        "x": 50,
+        "y": 50,
+        "zoom": 100,
+        "format": "jpeg",
+        "strip": true,
+        "keep": false
+      }
+    },
+    {
+      "kind": "rename",
+      "value": {
+        "mode": "series",
+        "prefix": "报名照-",
+        "start": 1,
+        "pad": 3,
+        "suffix": "",
+        "find": "",
+        "replacement": ""
+      }
+    }
+  ],
+  "requirements": {
+    "format": "jpeg",
+    "width": 413,
+    "height": 579,
+    "maxBytes": 204800,
+    "removeMetadata": true
+  }
+}
