@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+.DS_Store
+*.local
+.env*
+release/
+
+.models/
+public/packs/
+public/studio/
+*.fkpack

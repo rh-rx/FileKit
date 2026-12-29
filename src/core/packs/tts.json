@@ -1,0 +1,81 @@
+{
+  "name": "tts",
+  "size": 86827898,
+  "version": "2.0.4-f15-shuffle1",
+  "parts": [
+    {
+      "key": "data",
+      "offset": 0,
+      "length": 82845088,
+      "size": 131238616,
+      "gzip": true
+    },
+    {
+      "key": "wasm",
+      "offset": 82845088,
+      "length": 3952262,
+      "size": 14369768,
+      "gzip": true
+    },
+    {
+      "key": "tts",
+      "offset": 86797350,
+      "length": 7162,
+      "size": 41576,
+      "gzip": true
+    },
+    {
+      "key": "main",
+      "offset": 86804512,
+      "length": 23386,
+      "size": 83870,
+      "gzip": true
+    }
+  ],
+  "chunks": [
+    {
+      "sha": "6f5e09119afbf7e14985212d32b7716bff7f35bbd247d07120eac250a100a64f",
+      "length": 8388608
+    },
+    {
+      "sha": "d76c5fe68f68c0692cd4d567660d02208b97dcb2c62f8680a49ab14a4e69fc44",
+      "length": 8388608
+    },
+    {
+      "sha": "65f93078e8d2e9318756ee4537211fb445d0c15adc7967c73f826dac4b8907f6",
+      "length": 8388608
+    },
+    {
+      "sha": "a2a384654dd2feadbef901666b1326e569eaec24728067ea00e58dd36bd10d95",
+      "length": 8388608
+    },
+    {
+      "sha": "77ae34e88fe4b56734cb475620eb6f80bd8dc8dcf4ea604816c547d0f989461b",
+      "length": 8388608
+    },
+    {
+      "sha": "44867d97e9d1dfa6f99076afa9ab82468d856697cf375013690c924ff0c5210a",
+      "length": 8388608
+    },
+    {
+      "sha": "4d2dea84e4dd89032e48c1ee7f65d2a20b78513e11f0b5aa8d3b8cca95ea9ea5",
+      "length": 8388608
+    },
+    {
+      "sha": "803a419fb797d665939c161976560549c8fb56a05b37ba874faec2e00c8ea254",
+      "length": 8388608
+    },
+    {
+      "sha": "4268e8d0e66e8c9fd3aa7e3b22abec0e350745681923180ce031c64e35aebda4",
+      "length": 8388608
+    },
+    {
+      "sha": "119adb19a708bf112c727679c04383aa255b767c0f2d4426cc5fab99a18fad93",
+      "length": 8388608
+    },
+    {
+      "sha": "adb1617e2c42de5f6a8b7aaf2b438326225fb0f235e0f34a945a98023864bbdf",
+      "length": 2941818
+    }
+  ]
+}

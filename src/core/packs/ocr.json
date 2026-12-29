@@ -1,0 +1,73 @@
+{
+  "name": "ocr",
+  "size": 8853879,
+  "version": "7.0.0",
+  "parts": [
+    {
+      "key": "pdf",
+      "offset": 0,
+      "length": 137107,
+      "size": 474284,
+      "gzip": true
+    },
+    {
+      "key": "pdfWorker",
+      "offset": 137107,
+      "length": 380093,
+      "size": 1271915,
+      "gzip": true
+    },
+    {
+      "key": "resources",
+      "offset": 517200,
+      "length": 2076437,
+      "size": 2076437,
+      "gzip": false
+    },
+    {
+      "key": "docx",
+      "offset": 2593637,
+      "length": 99133,
+      "size": 326384,
+      "gzip": true
+    },
+    {
+      "key": "core",
+      "offset": 2692770,
+      "length": 1455603,
+      "size": 3896484,
+      "gzip": true
+    },
+    {
+      "key": "worker",
+      "offset": 4148373,
+      "length": 33865,
+      "size": 111307,
+      "gzip": true
+    },
+    {
+      "key": "chi_sim",
+      "offset": 4182238,
+      "length": 1718768,
+      "size": 1718768,
+      "gzip": false
+    },
+    {
+      "key": "eng",
+      "offset": 5901006,
+      "length": 2952873,
+      "size": 2952873,
+      "gzip": false
+    }
+  ],
+  "chunks": [
+    {
+      "sha": "eadfb89f51329fd29296c1ee39d52edb7c0a74a41b3bb1abfdc0663e8cd7cec1",
+      "length": 8388608
+    },
+    {
+      "sha": "f3cc4a8532db36839ae47d1fb35df4c8ffd5b380c94fd81d04a36ed248be2aa6",
+      "length": 465271
+    }
+  ]
+}
